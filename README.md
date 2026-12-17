@@ -31,6 +31,13 @@ The agent is told to answer only from this text, so if something is missing it w
 - Website chat only (no email)
 - No order lookup
 - No escalation alerts or conversation log
+## Full version
+ Need email replies, secure order lookup and human handoff? The full template adds:
+- Gmail inbox replies in the same thread
+- Order status with an identity check that runs in code before the AI (email match or last 4 phone digits). Failed tries are counted per order, so a new chat doesn't reset them; after 3, the customer goes to a human
+- Escalation alerts and a conversation log
+- A 15-page setup guide
+It's a paid template: https://aiacademyar.com/?lang=en#ai-customer-agent-en
 
 ## License
 MIT. Use it, change it, ship it.
